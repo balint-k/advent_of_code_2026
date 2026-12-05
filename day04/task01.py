@@ -33,4 +33,4 @@ for ablakSzelesseg in [5]: #range(1, hossz +1):
 
         match = []
         for char in ablakSzelesseg:
-
+            
