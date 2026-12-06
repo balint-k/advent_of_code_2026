@@ -97,6 +97,7 @@ def decodeAction(code: int) -> None:
     elif code == 8:
         micro.replace(0, 4)
 
+
 values = []
 for i in range(combination):
     for j in range(combination):
@@ -108,6 +109,6 @@ for i in range(combination):
             if micro.value not in values:
                 values.append(micro.value)
 
-#print(values)
-#print(len(values))
+#  print(values)
+#  print(len(values))
 print(sum(values))
