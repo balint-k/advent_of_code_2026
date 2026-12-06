@@ -1,33 +1,29 @@
 
-
 with open("barcodes.txt", "r") as f:
     data = f.read().splitlines()
 
 step = 0
 
 for barcode in data:
-    hossz = len(barcode)
-    for ablakSzelesseg in range(1, hossz + 1):
-        passCheck = True
-        for start in range(ablakSzelesseg):
-            id = start
-            stop = False
+    for window in range(1, len(barcode) + 1):
+        ok = True
+        for start in range(window):
+
             char = ""
+            for id in range(start, len(barcode), window):
+                if barcode[id] == "?":
+                    continue
+                if char != "" and barcode[id] != char:
+                    ok = False
+                    break
+                else:
+                    char = barcode[id]
 
-            while not stop:
-                if barcode[id] != "?":
-                    if char != "" and barcode[id] != char:
-                        stop = True
-                        passCheck = False
-                    else:
-                        char = barcode[id]
-                id += ablakSzelesseg
+            if not ok:
+                break
 
-                if id >= hossz:
-                    stop = True
-
-        if passCheck:
-            step += ablakSzelesseg
+        if ok:
+            step += window
             break
 
 print(step)
