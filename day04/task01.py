@@ -1,36 +1,33 @@
 
 
-
-"""
-Holnapra:
-barcode egy szalag
-ablakokat növelve
-megnézni hogy az ablak ismétlődik-e tőle jobbra (offsetelés)
-"""
-
-
 with open("barcodes.txt", "r") as f:
     data = f.read().splitlines()
 
 step = 0
 
-
-
 for barcode in data:
-    if "?" in barcode:
-        pass
+    hossz = len(barcode)
+    for ablakSzelesseg in range(1, hossz + 1):
+        passCheck = True
+        for start in range(ablakSzelesseg):
+            id = start
+            stop = False
+            char = ""
 
+            while not stop:
+                if barcode[id] != "?":
+                    if char != "" and barcode[id] != char:
+                        stop = True
+                        passCheck = False
+                    else:
+                        char = barcode[id]
+                id += ablakSzelesseg
 
+                if id >= hossz:
+                    stop = True
 
-barcode = "o??v???y"
+        if passCheck:
+            step += ablakSzelesseg
+            break
 
-
-
-hossz = len(barcode)
-barcode = barcode + barcode
-for ablakSzelesseg in [5]: #range(1, hossz +1):
-    for offset in range(ablakSzelesseg):
-
-        match = []
-        for char in ablakSzelesseg:
-            
+print(step)
