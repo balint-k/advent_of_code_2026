@@ -1,4 +1,3 @@
-
 import sys
 sys.setrecursionlimit(1000000000)
 
@@ -23,9 +22,8 @@ def decodeButton(value: int, button: str) -> int:
         return value // number
 
     if "->" in button:
-        A = int(button[1])
-        B = int(button[-2])
-        return int(str(value).replace(str(A), str(B)))
+        oldNumber = int(button[1])
+        return int(str(value).replace(str(oldNumber), str(number)))
 
     return value * 10 + number
 
@@ -49,9 +47,8 @@ class Element:
         self.childs = []
         if not self.stop():
             for nextButton in self.buttons:
-                self.childs.append(
-                    Element(self.value, nextButton, self.depth)
-                )
+                element = Element(self.value, nextButton, self.depth)
+                self.childs.append(element)
         if self.value not in self.values:
             self.values.append(self.value)
 
