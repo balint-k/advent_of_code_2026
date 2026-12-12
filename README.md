@@ -10,7 +10,7 @@ Here are my solutions for the problems (I tilt easily)
 | 2 | Cyclic list, LUT, hash|
 | 3 | Iterations and iterations (idk) |
 | 4 | Shortest valid period |
-| 5 | |
+| 5 | Recursion |
 | 6 | |
 | 7 | |
 | 8 | |
