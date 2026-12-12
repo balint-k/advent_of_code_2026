@@ -4,14 +4,14 @@ Here are my solutions for the problems (I tilt easily)
 
 ## Problems
 
-| Day | Problem |
-|-|-|
+| Day | Problem | Spaghetti Code |
+|-|-| - |
 | 1 | Hash table, min/max search or sorting (lol)|
 | 2 | Cyclic list, LUT, hash|
 | 3 | Iterations and iterations (idk) |
 | 4 | Shortest valid period |
 | 5 | Recursion |
-| 6 | |
+| 6 | Breadth-First Search, coordinates| Yes |
 | 7 | |
 | 8 | |
 | 9 | |
