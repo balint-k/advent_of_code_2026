@@ -1,5 +1,5 @@
 
-from src.day02 import solveFirst, solveSecond, calcDistance, pattern
+from src.day09 import solveFirst, solveSecond, calcDistance, pattern
 
 import unittest
 
