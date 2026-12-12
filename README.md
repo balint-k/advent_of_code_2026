@@ -8,8 +8,8 @@ Here are my solutions for the problems (I tilt easily)
 |-|-|
 | 1 | Hash table, min/max search or sorting (lol)|
 | 2 | Cyclic list, LUT, hash|
-| 3 | |
-| 4 | |
+| 3 | Iterations and iterations (idk) |
+| 4 | Shortest valid period |
 | 5 | |
 | 6 | |
 | 7 | |
