@@ -12,7 +12,7 @@ Here are my solutions for the problems (I tilt easily)
 | 4 | Shortest valid period |
 | 5 | Recursion |
 | 6 | Breadth-First Search, coordinates| Yes |
-| 7 | |
+| 7 | Matrix equation (AX = B) |
 | 8 | |
 | 9 | |
 | 10 | |

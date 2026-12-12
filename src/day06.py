@@ -1,4 +1,3 @@
-from sqlite3 import connect
 
 def manualToConnections(inputs: str) -> list:
     connections = []
@@ -115,10 +114,8 @@ def solveSecond(inputs: str) -> list:
         for j in range(size + 1):
             coordinates[map[i][j]] = [j, -i]
 
-    print(coordinates['1'], coordinates['2'], coordinates['3'])
-
     expected1 = [47, 30]
-    expected2= [29, 59]
+    expected2 = [29, 59]
     expected3 = [56, 35]
 
     def getDiff(A, B):
@@ -136,31 +133,16 @@ def solveSecond(inputs: str) -> list:
             for coordinate in coordinates:
                 coordinates[coordinate] = add(coordinates[coordinate], diff)
             
-            print(
-                coordinates['1'], expected1, "|", 
-                coordinates['2'], expected2, "|", 
-                coordinates['3'], expected3
-            )
             if (
                 coordinates['1'] == expected1 and
                 coordinates['2'] == expected2 and
                 coordinates['3'] == expected3
             ):
-                return coordinates["2026"]
+                solution = coordinates["2026"]
             for coordinate in coordinates:
                 coordinates[coordinate] = rotate(coordinates[coordinate])
-
-
 
         for coordinate in coordinates:
             coordinates[coordinate][1] = -coordinates[coordinate][-1]
 
-
-
-    with open("out.txt", "w") as f:
-        for row in map:
-            for bulb in row:
-                id = str(bulb).zfill(5)
-                f.write(f" {id},")
-            f.write("\n")
-
+    return solution

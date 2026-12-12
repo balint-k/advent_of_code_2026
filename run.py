@@ -15,7 +15,7 @@ if int(day) in solved:
     solveSecond = getattr(module, "solveSecond")
 
     print(f"First solution is: {solveFirst(data)}")
-    print(f"First solution is: {solveSecond(data)}")
+    print(f"Second solution is: {solveSecond(data)}")
 
 else:
     print("This day is not solved yet")
