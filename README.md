@@ -7,7 +7,7 @@ Here are my solutions for the problems (I tilt easily)
 | Day | Problem |
 |-|-|
 | 1 | Hash table, min/max search or sorting (lol)|
-| 2 | |
+| 2 | Cyclic list, LUT, hash|
 | 3 | |
 | 4 | |
 | 5 | |
