@@ -4,7 +4,7 @@ Here are my solutions for the problems (I tilt easily)
 
 ## Problems
 
-| Day | Problem | Spaghetti / Unfinished |
+| Day | My solution | Spaghetti / Unfinished |
 |-|-| - |
 | 1 | Hash table, min/max search or sorting (lol)|
 | 2 | Cyclic list, LUT, hash|
@@ -14,7 +14,7 @@ Here are my solutions for the problems (I tilt easily)
 | 6 | Breadth-First Search, coordinates| Spaghetti |
 | 7 | Matrix equation (AX = B) |
 | 8 | Forward / Backward steps| Unfinished |
-| 9 | |
+| 9 | Window check| Unfinished |
 | 10 | |
 | 11 | |
 | 12 | |
