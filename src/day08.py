@@ -13,7 +13,7 @@ def loadParameters(inputs: str) -> dict:
 
 
 def generatePassword(parameters: dict) -> str:
-    #TODO
+    #  TODO
     index = 1
     password = parameters["Seed"] + parameters["Seed"][0]
 
@@ -35,5 +35,5 @@ def solveFirst(inputs: str) -> str:
 
 def solveSecond(inputs: str) -> str:
     parameters = loadParameters(inputs)
-    parameters["Start"] += 100000000000000
+    #  parameters["Start"] += 100000000000000
     return generatePassword(parameters)
