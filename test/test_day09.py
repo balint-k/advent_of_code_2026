@@ -1,15 +1,19 @@
 
-from src.day09 import solveFirst, solveSecond, calcDistance, pattern
+from src.day09 import solveFirst, solveSecond, loadPCB
 
 import unittest
 
 
 class TestSolution(unittest.TestCase):
-    def test_calcDistance(self):
-        self.assertEqual(calcDistance(pattern[0], pattern[-1]), len(pattern)-1)
+    def test_loadPCB(self):
+        with open("test/test_inputs/day09_01.txt", "r") as f:
+            input = f.read()
+        self.assertEqual(loadPCB(input), ['#####', '#F-7#', '#|#|#', '#L-J#', '#####'])
 
     def test_first_example1(self):
-        self.assertEqual(solveFirst("obbvb"), 16)
+        with open("test/test_inputs/day09_01.txt", "r") as f:
+            input = f.read()
+        self.assertEqual(solveFirst(input), 16)
 
     def test_first_example2(self):
         self.assertEqual(solveFirst("roygbv"), 11)

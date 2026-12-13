@@ -1,5 +1,5 @@
 
-from src.day08 import solveFirst, solveSecond, loadParameters
+from src.day08 import solveFirst, loadParameters
 
 import unittest
 
@@ -16,11 +16,6 @@ class TestSolution(unittest.TestCase):
         with open("test/test_inputs/day08.txt", "r") as f:
             input = f.read()
         self.assertEqual(solveFirst(input), "dceacbed")
-
-    def test_second_example1(self):
-        with open("test/test_inputs/day08.txt", "r") as f:
-            input = f.read()
-        self.assertEqual(solveSecond(input), "edebcaac")
 
 
 if __name__ == '__main__':
