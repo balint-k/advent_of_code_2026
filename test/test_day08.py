@@ -1,36 +1,26 @@
 
-from src.day08 import solveFirst, solveSecond, calcDistance, pattern
+from src.day08 import solveFirst, solveSecond, loadParameters
 
 import unittest
 
 
 class TestSolution(unittest.TestCase):
-    def test_calcDistance(self):
-        self.assertEqual(calcDistance(pattern[0], pattern[-1]), len(pattern)-1)
+    def test_loadParameters(self):
+        with open("test/test_inputs/day08.txt", "r") as f:
+            input = f.read()
+        self.assertEqual(loadParameters(input)["Seed"], "abcde")
+        self.assertEqual(loadParameters(input)["Start"], 60)
+        self.assertEqual(loadParameters(input)["Lenght"], 8)
 
     def test_first_example1(self):
-        self.assertEqual(solveFirst("obbvb"), 16)
-
-    def test_first_example2(self):
-        self.assertEqual(solveFirst("roygbv"), 11)
-
-    def test_first_example3(self):
-        self.assertEqual(solveFirst("vbgyor"), 30)
-
-    def test_first_example4(self):
-        self.assertEqual(solveFirst("vvvvvv"), 35)
+        with open("test/test_inputs/day08.txt", "r") as f:
+            input = f.read()
+        self.assertEqual(solveFirst(input), "dceacbed")
 
     def test_second_example1(self):
-        self.assertEqual(solveSecond("rybryb"), 32)
-
-    def test_second_example2(self):
-        self.assertEqual(solveSecond("vrvbvg"), 33)
-
-    def test_second_example3(self):
-        self.assertEqual(solveSecond("groovyyoyo"), 55)
-
-    def test_second_example4(self):
-        self.assertEqual(solveSecond("roygbvroygbvroygbv"), 103)
+        with open("test/test_inputs/day08.txt", "r") as f:
+            input = f.read()
+        self.assertEqual(solveSecond(input), "edebcaac")
 
 
 if __name__ == '__main__':

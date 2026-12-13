@@ -4,16 +4,16 @@ Here are my solutions for the problems (I tilt easily)
 
 ## Problems
 
-| Day | Problem | Spaghetti Code |
+| Day | Problem | Spaghetti / Unfinished |
 |-|-| - |
 | 1 | Hash table, min/max search or sorting (lol)|
 | 2 | Cyclic list, LUT, hash|
 | 3 | Iterations and iterations (idk) |
 | 4 | Shortest valid period |
 | 5 | Recursion |
-| 6 | Breadth-First Search, coordinates| Yes |
+| 6 | Breadth-First Search, coordinates| Spaghetti |
 | 7 | Matrix equation (AX = B) |
-| 8 | |
+| 8 | Forward / Backward steps| Unfinished |
 | 9 | |
 | 10 | |
 | 11 | |

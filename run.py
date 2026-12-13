@@ -2,7 +2,7 @@
 import importlib
 
 
-solved = [i for i in range(8)]
+solved = [i for i in range(25)]
 
 day = input("Which day's solution do you want to know?\n")
 
