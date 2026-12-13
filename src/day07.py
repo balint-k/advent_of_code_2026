@@ -1,6 +1,7 @@
 
 import numpy as np
 
+
 def findAllUnique(instructions: list) -> list[str]:
     variables = []
 
